@@ -1,0 +1,17 @@
+polars>=1.0
+pyarrow
+requests
+pytest
+pandas
+numpy
+scikit-learn
+lightgbm
+catboost
+shap
+holidays
+tabpfn-client
+matplotlib
+seaborn
+jupyter
+nbformat
+ipykernel

@@ -1,0 +1,71 @@
+{
+  "modelos": {
+    "C": {
+      "objetivo": "C",
+      "algoritmo": "tabpfn",
+      "bloques": [
+        "historicas",
+        "programacion",
+        "avion_que_llega",
+        "congestion",
+        "clima",
+        "avisos_faa"
+      ],
+      "tamanio_entrenamiento": 500000
+    },
+    "D": {
+      "objetivo": "D",
+      "algoritmo": "tabpfn",
+      "bloques": [
+        "historicas",
+        "programacion",
+        "avion_que_llega",
+        "congestion",
+        "clima",
+        "avion_faa",
+        "avisos_faa"
+      ],
+      "tamanio_entrenamiento": 500000
+    },
+    "C_lightgbm": {
+      "objetivo": "C",
+      "algoritmo": "lightgbm",
+      "bloques": [
+        "historicas",
+        "programacion",
+        "avion_que_llega",
+        "congestion",
+        "clima",
+        "avisos_faa"
+      ],
+      "tamanio_entrenamiento": 4000000
+    },
+    "D_lightgbm": {
+      "objetivo": "D",
+      "algoritmo": "lightgbm",
+      "bloques": [
+        "historicas",
+        "programacion",
+        "avion_que_llega",
+        "congestion",
+        "clima",
+        "avion_faa",
+        "avisos_faa"
+      ],
+      "tamanio_entrenamiento": 4000000
+    }
+  },
+  "combinacion": {
+    "C": "promedio_con_lightgbm",
+    "D": "solo_principal"
+  },
+  "justificacion": {
+    "bloques_D": "Ablación: los 7 bloques GO (registro FAA justo: mejora media 0,105%).",
+    "bloques_C": "Ablación: registro FAA NO-GO (empeora en 2024 y 2025); programación NO-GO sola pero GO en selección hacia atrás.",
+    "algoritmo": "TabPFN-4 API (contexto 500k) le gana a LightGBM 1,5 M en los dos pliegues: D −0,7%, C −5%.",
+    "combinacion_D": "Promedio TabPFN + LightGBM mejora 0,08% y 0,09%: por debajo del umbral de 0,1% → NO-GO.",
+    "lightgbm": "Respaldo local (4 M vuelos, la curva de aprendizaje mejora hasta 4 M) y base del análisis SHAP.",
+    "combinacion_C": "Promedio TabPFN + LightGBM (6 bloques, validación 200k): mejora 0,827% (2024) y 0,013% (2025) sobre TabPFN solo; media 0,42% ≥ 0,1% y mejora en los dos pliegues → GO (en 2025, por muy poco).",
+    "confirmacion_C": "TabPFN con los 6 bloques le gana a LightGBM 1,5 M: −5,4% (2024) y −4,1% (2025)."
+  }
+}

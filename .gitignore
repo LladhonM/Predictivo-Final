@@ -1,0 +1,28 @@
+# Entorno de Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Cachés de herramientas
+.pytest_cache/
+.ipynb_checkpoints/
+catboost_info/
+
+# Datos (2,1 GB): se regeneran con los scripts de src/ (descargar_*, procesar_*, construir_features).
+# El registro de la FAA se baja a mano (ver ESTADO.md).
+data/
+
+# Modelos entrenados: se regeneran con src/entrenar_modelo_final.py.
+# Los de TabPFN pesan más de 100 MB (límite de GitHub por archivo). Se versiona config_final.json.
+models/*.joblib
+
+# Secretos (el token de TabPFN vive en ~/.tabpfn_token, fuera del proyecto)
+.env
+.env.*
+*.token
+.tabpfn_token
+
+# Sistema operativo y editores
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+C: tabpfn con 499,551 vuelos
+D: tabpfn con 499,482 vuelos
+C_lightgbm: lightgbm con 3,998,543 vuelos
+D_lightgbm: lightgbm con 3,998,143 vuelos

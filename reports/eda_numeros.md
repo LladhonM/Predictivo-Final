@@ -1,0 +1,22 @@
+# EDA — cifras clave (vuelos desde los 30 aeropuertos, 2022-01 a 2026-05, sin cadenas del avión inconsistentes)
+
+- Mes con más cancelaciones: 2022-01 (3.0%).
+- Demora mensual entre 13.3% y 30.0%.
+- Demora a las 6 h: 7.8%; a las 19 h: 31.2%.
+- Avión «Debía salir y no salió»: 835,325 vuelos, 80.7% demorados, 10.47% cancelados.
+- Avión «Todavía no le toca salir»: 515,936 vuelos, 35.5% demorados, 1.43% cancelados.
+- Avión «Primer vuelo del día»: 624,098 vuelos, 26.7% demorados, 1.62% cancelados.
+- Avión «En vuelo»: 12,296,185 vuelos, 20.0% demorados, 0.41% cancelados.
+- Avión «Ya aterrizó»: 4,764,635 vuelos, 12.6% demorados, 0.48% cancelados.
+- % demorados por atraso conocido del avión: ≤0: 13%, 1–15: 24%, 16–30: 40%, 31–45: 53%, 46–60: 58%, 61–90: 58%, 91–120: 54%, 121–180: 46%, >180: 39%
+- Minutos de demora por causa: Avión que llega tarde 39.3%, Aerolínea 35.8%, Sistema aéreo (NAS) 19.4%, Clima extremo 5.4%, Seguridad 0.2%.
+- Tormenta en origen: 151,254 vuelos, 60.6% demorados, 6.36% cancelados.
+- Nieve en origen: 193,829 vuelos, 36.9% demorados, 7.32% cancelados.
+- Visibilidad < 3 mi: 520,112 vuelos, 29.5% demorados, 3.88% cancelados.
+- Techo < 1.000 pies: 880,608 vuelos, 23.2% demorados, 1.81% cancelados.
+- El 5% de los días concentra el 33% de las cancelaciones.
+- Peores días: 2026-01-25 (34%), 2022-12-23 (17%), 2026-01-26 (17%), 2026-03-16 (13%), 2022-12-26 (13%).
+- Aeropuerto con menos demora: SLC (14.9%); con más: BWI (28.1%).
+- % demorados por pendientes en origen: ≤ −1: 19%, 0: 14%, 1–2: 20%, 3–5: 24%, 6–10: 29%, 11–20: 38%, > 20: 64%
+- Aviso GS/GDP = False: 17,350,914 vuelos, 18.7% demorados, 0.62% cancelados.
+- Aviso GS/GDP = True: 1,685,265 vuelos, 47.7% demorados, 4.15% cancelados.
