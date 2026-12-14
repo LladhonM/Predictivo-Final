@@ -34,8 +34,7 @@ Detalle completo en [`reports/evaluacion_prueba.md`](reports/evaluacion_prueba.m
 ├── notebooks/               01 datos y features · 02 EDA · 03 modelado · 04 evaluación final
 ├── reports/                 Resultados: EDA, experimentos, evaluación, auditoría de leakage, figuras y logs
 ├── models/config_final.json Configuración del modelo final (los .joblib no se versionan)
-├── docs/                    Spec de diseño, plan de adquisición, guía de estudio
-├── presentacion/            Guion oral, PDF de la presentación y piezas del tablero
+├── presentacion/            PDF de la presentación
 ├── data/                    Datos crudos y procesados (no se versionan: se regeneran)
 └── requirements.txt
 ```
@@ -115,19 +114,17 @@ Cada experimento se agrega a `reports/experimentos.csv`. Las comparaciones con T
 .venv/bin/python src/vuelo_protagonista.py
 ```
 
-> ⚠️ **`aplicar_modelo.py` consume unos 17 M créditos de la API de TabPFN.** Las predicciones de la prueba ya están calculadas: no hace falta volver a correrlo para evaluar.
+> ⚠️ **`aplicar_modelo.py` consume unos 17 M créditos de la API de TabPFN.** Para ver los resultados no hace falta correrlo: están en `reports/` y en las notebooks ejecutadas.
 
 ### 6. Notebooks
 
-```bash
-.venv/bin/python notebooks/generar_notebooks.py
-```
+Las cuatro notebooks están en el repositorio ya ejecutadas, con sus salidas. Para ejecutarlas de nuevo hacen falta los datos procesados y las predicciones de la prueba (pasos 2 a 5):
 
 ```bash
 .venv/bin/jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=final-vuelos notebooks/0*.ipynb
 ```
 
-El generador reescribe las cuatro notebooks sin salidas: siempre hay que ejecutarlas después. La 04 no llama a TabPFN.
+La 04 no llama a TabPFN: lee las predicciones que guardó `aplicar_modelo.py`.
 
 ### Token de TabPFN
 
@@ -163,7 +160,6 @@ Los scripts que usan TabPFN leen el token de la variable de entorno `TABPFN_TOKE
 
 ## Documentación
 
-- [`docs/spec_diseno.md`](docs/spec_diseno.md): diseño del proyecto y sus decisiones.
-- [`docs/guia_de_estudio.md`](docs/guia_de_estudio.md): explicación completa, glosario y preguntas frecuentes.
-- [`presentacion/guion_oral.md`](presentacion/guion_oral.md): guion de la exposición con tiempos.
 - [`presentacion/sale_a_horario_final.pdf`](presentacion/sale_a_horario_final.pdf): la presentación.
+- [`notebooks/`](notebooks/): el recorrido completo, de los datos a la evaluación final.
+- [`reports/`](reports/): resultados de cada etapa (EDA, experimentos, evaluación y auditoría de leakage).

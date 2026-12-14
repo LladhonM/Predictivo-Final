@@ -8,8 +8,16 @@ __pycache__/
 .ipynb_checkpoints/
 catboost_info/
 
-# Bitácora personal de trabajo (no se versiona)
+# Documentos y herramientas de trabajo (no se versionan): bitácora, spec, plan, guía de estudio
 ESTADO.md
+docs/
+
+# Generador de las notebooks (las notebooks ejecutadas sí se versionan)
+notebooks/generar_notebooks.py
+
+# Presentación: solo se versiona el PDF (guiones, piezas del tablero y scripts generadores quedan locales)
+presentacion/*
+!presentacion/Final_Análisis_Predictivo_(ITBA).pdf
 
 # Datos (2,1 GB): se regeneran con los scripts de src/ (descargar_*, procesar_*, construir_features).
 # El registro de la FAA se baja a mano (ver README.md).
