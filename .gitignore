@@ -8,8 +8,11 @@ __pycache__/
 .ipynb_checkpoints/
 catboost_info/
 
+# Bitácora personal de trabajo (no se versiona)
+ESTADO.md
+
 # Datos (2,1 GB): se regeneran con los scripts de src/ (descargar_*, procesar_*, construir_features).
-# El registro de la FAA se baja a mano (ver ESTADO.md).
+# El registro de la FAA se baja a mano (ver README.md).
 data/
 
 # Modelos entrenados: se regeneran con src/entrenar_modelo_final.py.
